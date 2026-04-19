@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: telemetry-relay
+    env: node
+    rootDir: telemetry-relay
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
